@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Computer Science | </title>
+    <link>https://alexli140.github.io/ru/tags/computer-science/</link>
+      <atom:link href="https://alexli140.github.io/ru/tags/computer-science/index.xml" rel="self" type="application/rss+xml" />
+    <description>Computer Science</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 07 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://alexli140.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
+      <title>Computer Science</title>
+      <link>https://alexli140.github.io/ru/tags/computer-science/</link>
+    </image>
+    
+    <item>
+      <title>Моя учебная неделя</title>
+      <link>https://alexli140.github.io/ru/blog/01/</link>
+      <pubDate>Sat, 07 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexli140.github.io/ru/blog/01/</guid>
+      <description>&lt;h2 id=&#34;-итоги-недели&#34;&gt;📅 Итоги недели&lt;/h2&gt;
+&lt;p&gt;Эта неделя в университете оказалась продуктивной и интересной. Обучаясь на направлении &lt;strong&gt;«Компьютерные науки»&lt;/strong&gt;, я продолжаю постепенно погружаться в мир программирования, алгоритмов и современных технологий.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;🎓 На лекциях по &lt;strong&gt;компьютерным наукам&lt;/strong&gt; мы изучали основы алгоритмов и обсуждали, как они используются при разработке программных систем.&lt;/li&gt;
+&lt;li&gt;💻 На практических занятиях я продолжил работать с &lt;strong&gt;программированием&lt;/strong&gt;, выполняя задания и тренируясь писать более структурированный и понятный код.&lt;/li&gt;
+&lt;li&gt;📊 Также уделили внимание &lt;strong&gt;структурам данных&lt;/strong&gt;, что помогло лучше понять, как эффективно хранить и обрабатывать информацию в программах.&lt;/li&gt;
+&lt;li&gt;📚 Дополнительно изучал материалы по современным IT-технологиям и развитию программной инженерии.&lt;/li&gt;
+&lt;li&gt;🤝 Работал над учебными заданиями вместе с одногруппниками, что помогло обменяться идеями и лучше разобраться в сложных темах.&lt;/li&gt;
+&lt;li&gt;🌿 В свободное время старался немного отдыхать, чтобы сохранить баланс между учебой и личным временем.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Каждая учебная неделя помогает мне лучше понимать основы &lt;strong&gt;компьютерных наук&lt;/strong&gt;, развивать навыки программирования и постепенно двигаться к будущей профессии в сфере IT.&lt;/p&gt;
+&lt;p&gt;А как прошла ваша неделя? 🚀&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
