@@ -5,12 +5,33 @@
     <link>https://alexli140.github.io/ru/publications/</link>
       <atom:link href="https://alexli140.github.io/ru/publications/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 21 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://alexli140.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
       <title>Publications</title>
       <link>https://alexli140.github.io/ru/publications/</link>
     </image>
+    
+    <item>
+      <title>Языки разметки. LaTeX</title>
+      <link>https://alexli140.github.io/ru/publications/02/</link>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexli140.github.io/ru/publications/02/</guid>
+      <description>&lt;h2 id=&#34;-языки-разметки-и-latex&#34;&gt;📝 Языки разметки и LaTeX&lt;/h2&gt;
+&lt;p&gt;В современном цифровом мире &lt;strong&gt;языки разметки&lt;/strong&gt; играют важную роль в создании, структурировании и оформлении информации. Они позволяют задавать не только содержание документа, но и его логическую организацию: заголовки, списки, таблицы, формулы и другие элементы.&lt;/p&gt;
+&lt;p&gt;Одним из наиболее известных инструментов в этой области является &lt;strong&gt;LaTeX&lt;/strong&gt; — система подготовки документов, которая особенно широко используется в научной и образовательной среде.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;📚 &lt;strong&gt;Языки разметки&lt;/strong&gt; помогают описывать структуру текста с помощью специальных команд и тегов. Благодаря этому документ становится более организованным и удобным для обработки.&lt;/li&gt;
+&lt;li&gt;💻 &lt;strong&gt;LaTeX&lt;/strong&gt; особенно популярен среди студентов, преподавателей, исследователей и специалистов технических направлений, поскольку позволяет создавать аккуратно оформленные документы высокого качества.&lt;/li&gt;
+&lt;li&gt;➕ Одним из главных преимуществ &lt;strong&gt;LaTeX&lt;/strong&gt; является удобная работа с &lt;strong&gt;математическими формулами&lt;/strong&gt;, что делает его практически стандартом для подготовки научных статей, курсовых и дипломных работ.&lt;/li&gt;
+&lt;li&gt;📄 С помощью LaTeX можно оформлять &lt;strong&gt;отчёты, рефераты, статьи, презентации, таблицы и библиографические списки&lt;/strong&gt;, соблюдая единый стиль документа.&lt;/li&gt;
+&lt;li&gt;⚙️ В отличие от обычных текстовых редакторов, LaTeX делает акцент не на ручном форматировании, а на логической структуре документа, что особенно удобно при работе с большими текстами.&lt;/li&gt;
+&lt;li&gt;🎓 Изучение LaTeX помогает лучше понять принципы подготовки профессиональной документации и развивает навыки аккуратной работы с научными материалами.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Таким образом, &lt;strong&gt;языки разметки&lt;/strong&gt; являются важным инструментом представления информации, а &lt;strong&gt;LaTeX&lt;/strong&gt; занимает среди них особое место благодаря своим возможностям в оформлении сложных документов. Его использование особенно полезно в учебной и научной деятельности, где важны точность, структура и качество оформления.&lt;/p&gt;
+&lt;p&gt;А пользовались ли вы LaTeX в учебе или работе? ✨&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>GitHub и его роль в разработке программного обеспечения</title>

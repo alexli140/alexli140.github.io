@@ -5,12 +5,32 @@
     <link>https://alexli140.github.io/ru/tags/student-life/</link>
       <atom:link href="https://alexli140.github.io/ru/tags/student-life/index.xml" rel="self" type="application/rss+xml" />
     <description>Student Life</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 07 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 14 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://alexli140.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
       <title>Student Life</title>
       <link>https://alexli140.github.io/ru/tags/student-life/</link>
     </image>
+    
+    <item>
+      <title>Моя учебная неделя</title>
+      <link>https://alexli140.github.io/ru/blog/02/</link>
+      <pubDate>Sat, 14 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexli140.github.io/ru/blog/02/</guid>
+      <description>&lt;h2 id=&#34;-итоги-недели&#34;&gt;📅 Итоги недели&lt;/h2&gt;
+&lt;p&gt;Эта учебная неделя прошла насыщенно и позволила закрепить уже полученные знания. Продолжая обучение на направлении &lt;strong&gt;«Компьютерные науки»&lt;/strong&gt;, я всё глубже погружаюсь в ключевые аспекты разработки и анализа программных решений.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;🎓 На лекциях мы рассматривали более сложные &lt;strong&gt;алгоритмы&lt;/strong&gt;, анализировали их эффективность и обсуждали области применения.&lt;/li&gt;
+&lt;li&gt;💻 На практических занятиях продолжал совершенствовать навыки &lt;strong&gt;программирования&lt;/strong&gt;, уделяя внимание чистоте кода и логике решений.&lt;/li&gt;
+&lt;li&gt;📊 Особое внимание было уделено теме &lt;strong&gt;структур данных&lt;/strong&gt;, что помогло лучше понять принципы оптимизации работы программ.&lt;/li&gt;
+&lt;li&gt;📚 Дополнительно изучал новые подходы в &lt;strong&gt;разработке программного обеспечения&lt;/strong&gt; и современные инструменты, используемые в индустрии.&lt;/li&gt;
+&lt;li&gt;🤝 Совместная работа с одногруппниками позволила обменяться опытом и найти более эффективные способы решения задач.&lt;/li&gt;
+&lt;li&gt;🌿 Старался поддерживать баланс между учебой и отдыхом, чтобы сохранять продуктивность в течение всей недели.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;С каждой неделей обучение становится всё более осмысленным: я не только изучаю теорию, но и учусь применять её на практике, постепенно формируя профессиональные навыки в сфере IT.&lt;/p&gt;
+&lt;p&gt;А как прошла ваша неделя? 🚀&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Моя учебная неделя</title>
