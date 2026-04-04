@@ -328,6 +328,10 @@
       href="https://alexli140.github.io/ru/events/"
     /></url>
   <url>
+    <loc>https://alexli140.github.io/ru/blog/03/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>https://alexli140.github.io/ru/publications/03/</loc><changefreq>weekly</changefreq></url>
+  <url>
     <loc>https://alexli140.github.io/ru/courses/hugo-blox/guide/formatting/button/</loc><changefreq>weekly</changefreq><xhtml:link
       rel="alternate"
       hreflang="en"
