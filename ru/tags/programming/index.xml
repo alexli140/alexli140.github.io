@@ -5,12 +5,45 @@
     <link>https://alexli140.github.io/ru/tags/programming/</link>
       <atom:link href="https://alexli140.github.io/ru/tags/programming/index.xml" rel="self" type="application/rss+xml" />
     <description>Programming</description>
-    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>ru-ru</language><lastBuildDate>Sat, 28 Mar 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://alexli140.github.io/media/icon_hu_fb558a5ed99f547e.png</url>
       <title>Programming</title>
       <link>https://alexli140.github.io/ru/tags/programming/</link>
     </image>
+    
+    <item>
+      <title>Языки научного программирования</title>
+      <link>https://alexli140.github.io/ru/publications/04/</link>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexli140.github.io/ru/publications/04/</guid>
+      <description>&lt;h2 id=&#34;-языки-научного-программирования&#34;&gt;🔬 Языки научного программирования&lt;/h2&gt;
+&lt;p&gt;Современные научные исследования невозможно представить без программирования. Языки научного программирования позволяют моделировать сложные процессы, анализировать большие объёмы данных и проводить вычисления, которые вручную выполнить практически невозможно.&lt;/p&gt;
+&lt;h3 id=&#34;-популярные-языки&#34;&gt;💻 Популярные языки&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;🐍 &lt;strong&gt;Python&lt;/strong&gt; — один из самых распространённых языков благодаря простоте и мощной экосистеме библиотек (&lt;em&gt;NumPy&lt;/em&gt;, &lt;em&gt;SciPy&lt;/em&gt;, &lt;em&gt;Pandas&lt;/em&gt;, &lt;em&gt;Matplotlib&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;📊 &lt;strong&gt;R&lt;/strong&gt; — широко используется в статистике и анализе данных, особенно в академической среде.&lt;/li&gt;
+&lt;li&gt;⚙️ &lt;strong&gt;MATLAB&lt;/strong&gt; — специализированная среда для численных вычислений, востребованная в инженерии и науке.&lt;/li&gt;
+&lt;li&gt;🔢 &lt;strong&gt;Julia&lt;/strong&gt; — современный язык, сочетающий высокую производительность с удобным синтаксисом.&lt;/li&gt;
+&lt;li&gt;🧮 &lt;strong&gt;Fortran&lt;/strong&gt; — классический язык, до сих пор применяемый в высокопроизводительных вычислениях.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-задачи-научного-программирования&#34;&gt;⚡ Задачи научного программирования&lt;/h3&gt;
+&lt;p&gt;Научные языки применяются для решения широкого круга задач:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;📈 анализ и визуализация данных&lt;/li&gt;
+&lt;li&gt;🧬 моделирование физических, биологических и экономических процессов&lt;/li&gt;
+&lt;li&gt;🤖 машинное обучение и искусственный интеллект&lt;/li&gt;
+&lt;li&gt;🔍 численные методы и оптимизация&lt;/li&gt;
+&lt;li&gt;🌍 обработка больших массивов научных данных&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-почему-это-важно&#34;&gt;🧠 Почему это важно&lt;/h3&gt;
+&lt;p&gt;Освоение языков научного программирования позволяет не только автоматизировать вычисления, но и глубже понимать исследуемые процессы. Программист в научной сфере становится связующим звеном между теорией и практикой.&lt;/p&gt;
+&lt;p&gt;Такие навыки особенно востребованы в эпоху больших данных и стремительного развития технологий.&lt;/p&gt;
+&lt;h3 id=&#34;-итог&#34;&gt;🚀 Итог&lt;/h3&gt;
+&lt;p&gt;Языки научного программирования открывают широкие возможности для исследований и инноваций. Их изучение помогает решать сложные задачи быстрее, точнее и эффективнее.&lt;/p&gt;
+&lt;p&gt;Какие языки используете вы в своих проектах? 👨‍💻&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>GitHub и его роль в разработке программного обеспечения</title>

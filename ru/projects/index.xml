@@ -13,27 +13,52 @@
     </image>
     
     <item>
-      <title>Pandas</title>
-      <link>https://alexli140.github.io/ru/projects/pandas/</link>
-      <pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://alexli140.github.io/ru/projects/pandas/</guid>
-      <description>&lt;p&gt;Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>PyTorch</title>
-      <link>https://alexli140.github.io/ru/projects/pytorch/</link>
-      <pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://alexli140.github.io/ru/projects/pytorch/</guid>
-      <description>&lt;p&gt;PyTorch is a Python package that provides tensor computation (like NumPy) with strong GPU acceleration.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>scikit-learn</title>
-      <link>https://alexli140.github.io/ru/projects/scikit/</link>
-      <pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>https://alexli140.github.io/ru/projects/scikit/</guid>
-      <description>&lt;p&gt;scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.&lt;/p&gt;</description>
+      <title>Сайт научного работника на Hugo Academic</title>
+      <link>https://alexli140.github.io/ru/projects/hugo/</link>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexli140.github.io/ru/projects/hugo/</guid>
+      <description>&lt;h2 id=&#34;-сайт-научного-работника-на-hugo-academic&#34;&gt;🌐 Сайт научного работника на Hugo Academic&lt;/h2&gt;
+&lt;p&gt;Персональный сайт стал важной частью профессионального имиджа научного работника. Он позволяет представить исследования, публикации и достижения в удобной и современной форме. Один из наиболее популярных инструментов для создания таких сайтов — &lt;strong&gt;Hugo&lt;/strong&gt; с темой &lt;strong&gt;Academic&lt;/strong&gt; (ныне известной как Wowchemy).&lt;/p&gt;
+&lt;h3 id=&#34;-почему-hugo-academic&#34;&gt;⚙️ Почему Hugo Academic&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;🚀 &lt;strong&gt;Быстрая генерация&lt;/strong&gt; — Hugo относится к статическим генераторам сайтов, что обеспечивает высокую скорость загрузки.&lt;/li&gt;
+&lt;li&gt;🎨 &lt;strong&gt;Готовые шаблоны&lt;/strong&gt; — тема Academic предлагает удобную структуру для научного портфолио.&lt;/li&gt;
+&lt;li&gt;🧩 &lt;strong&gt;Гибкость настройки&lt;/strong&gt; — можно легко изменять дизайн и структуру под свои задачи.&lt;/li&gt;
+&lt;li&gt;📄 &lt;strong&gt;Поддержка публикаций&lt;/strong&gt; — удобно оформлять статьи, проекты и резюме.&lt;/li&gt;
+&lt;li&gt;🌍 &lt;strong&gt;Хостинг без сложностей&lt;/strong&gt; — сайт можно разместить на GitHub Pages или других платформах.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-основные-разделы-сайта&#34;&gt;🧱 Основные разделы сайта&lt;/h3&gt;
+&lt;p&gt;Стандартный сайт научного работника включает:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;👤 &lt;strong&gt;О себе&lt;/strong&gt; — краткая информация, область исследований, контакты&lt;/li&gt;
+&lt;li&gt;📚 &lt;strong&gt;Публикации&lt;/strong&gt; — статьи, конференции, книги&lt;/li&gt;
+&lt;li&gt;💼 &lt;strong&gt;Проекты&lt;/strong&gt; — текущие и завершённые исследования&lt;/li&gt;
+&lt;li&gt;🧾 &lt;strong&gt;Резюме (CV)&lt;/strong&gt; — образование, опыт, навыки&lt;/li&gt;
+&lt;li&gt;📰 &lt;strong&gt;Блог&lt;/strong&gt; — заметки, отчёты, научные мысли&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-как-создать-сайт&#34;&gt;🛠️ Как создать сайт&lt;/h3&gt;
+&lt;p&gt;Процесс создания сайта включает несколько этапов:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Установка &lt;strong&gt;Hugo&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Выбор и подключение темы Academic (Wowchemy)&lt;/li&gt;
+&lt;li&gt;Настройка конфигурационного файла&lt;/li&gt;
+&lt;li&gt;Добавление контента (Markdown-файлы)&lt;/li&gt;
+&lt;li&gt;Публикация сайта на хостинге&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Даже без глубоких знаний веб-разработки можно быстро запустить полноценный сайт.&lt;/p&gt;
+&lt;h3 id=&#34;-преимущества-для-исследователя&#34;&gt;💡 Преимущества для исследователя&lt;/h3&gt;
+&lt;p&gt;Использование Hugo Academic даёт ряд преимуществ:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;📢 Повышение видимости научных работ&lt;/li&gt;
+&lt;li&gt;🤝 Упрощение поиска коллабораций&lt;/li&gt;
+&lt;li&gt;📊 Удобная презентация результатов исследований&lt;/li&gt;
+&lt;li&gt;🧑‍🏫 Формирование профессионального бренда&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-итог&#34;&gt;🚀 Итог&lt;/h3&gt;
+&lt;p&gt;Сайт на базе Hugo Academic — это эффективный инструмент для представления научной деятельности. Он сочетает в себе простоту, функциональность и современный подход к публикации контента.&lt;/p&gt;
+&lt;p&gt;Если вы ещё не создали свой сайт — возможно, сейчас самое время начать.&lt;/p&gt;
+&lt;p&gt;А есть ли у вас уже персональный сайт? 🌍&lt;/p&gt;
+</description>
     </item>
     
   </channel>
